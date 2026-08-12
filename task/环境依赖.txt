@@ -1,0 +1,7 @@
+支持的操作系统为Windows11。主软件名称为PostgreSQL Client，连接Windows本机PostgreSQL17数据库服务，通过psql.exe执行SQL。PostgreSQL按PostgreSQL License使用。
+
+辅助工具包括PowerShell7、Python3.12、UTF-8文本编辑器、CSV查看器和JSON查看器，用于装载本地材料、调用psql并导出结果。CUPED系数、分层效应和随机化分布都由PostgreSQL计算，外围脚本不代算统计量。
+
+固定版本软件可在准备阶段联网安装，开始分析后只访问本机数据库和本地文件。操作者需要创建本地数据库、执行DDL与DML、读取输入目录和新建输出目录的权限，不需要远程数据库或生产凭据。
+
+这些材料是脱敏构造的灰度数据，不含真实用户、业务指标或访问凭据。分析时需要守住流量池随机化单元、统一CUPED系数、分层等权和双侧边界，否则结论会偏离产品委员会实际要判断的策略收益。

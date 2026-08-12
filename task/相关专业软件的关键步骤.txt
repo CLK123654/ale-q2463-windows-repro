@@ -1,0 +1,8 @@
+1.在PostgreSQL Client中装载cluster_assignment.csv与user_period_metrics.csv，建立流量池主键、用户期次主键和外键。
+2.查询每个用户的PRE与POST配对关系，按analysis_brief.json核对层内分配和流量池期次人数。
+3.使用FILTER按cluster_id聚合PRE与POST均值，形成流量池指标关系。
+4.在流量池指标上用covar_samp与var_samp估计统一theta，计算adjusted_post。
+5.按stratum计算处理组与对照组差异，并对各层adjusted_effect等权汇总。
+6.在每层生成无序处理池组合，跨层组成合法分配并重算整体效应。
+7.由完整处理布尔向量识别观测分配，按双侧包含边界计算精确概率。
+8.导出流量池结果、分层结果、完整随机化分布和决策摘要，核对摘要与明细一致。
