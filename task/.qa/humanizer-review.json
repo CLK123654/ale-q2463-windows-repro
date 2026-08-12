@@ -1,0 +1,50 @@
+{
+  "skill": "humanizer-zh",
+  "result": "PASS",
+  "reviewed_scopes": [
+    "任务名称",
+    "任务概要",
+    "任务prompt",
+    "关键动作",
+    "评分表",
+    "环境依赖",
+    "软件步骤",
+    "输入材料中的自然语言",
+    "Reference中的用户可见文字",
+    "关键标准答案工作簿全部自然语言",
+    "任务规格工作簿全部自然语言"
+  ],
+  "scores": {
+    "直接性": 9,
+    "节奏": 9,
+    "信任度": 10,
+    "真实性": 9,
+    "精炼度": 9,
+    "total": 46
+  },
+  "minimum_total": 45,
+  "notes": [
+    "标题改为区域灰度收益复核，直接对应产品委员会要做的决策，没有互联网包装、pooled CUPED、精确随机化审计等概念堆叠。",
+    "Prompt从观察周期结束和周五评审会切入，没有输入包提供式开场、固定分配数量、冷启动、测试或逐字节验收口吻。",
+    "统计硬边界保留随机化单元、统一CUPED系数、分层等权和双侧包含边界，具体数值与评分条件放在评分表和标答。",
+    "交付面向实验分析师与产品委员会，正文不含制题返修、Windows复现或QA措辞，Reference只含完整实际交付物。",
+    "与同批标题和开场横向复读，未采用交接、审查、退场、冲突处理、整理等高频后缀，未发现伪引用、幻觉或推理断裂。"
+  ],
+  "reviewed_artifacts_sha256": {
+    "任务名称.txt": "6a286ee27796fddf202661799918df79b16a3915769da28144e35a34592948ea",
+    "任务概要.txt": "8b4adc8a369949c194c88368939e214f0208b07dd0fde4d6682914b545884008",
+    "任务prompt.txt": "b5072b98d7ef5e105a6ea2acef67d7395a883e17fa0dd61c1fa5b4adb836513a",
+    "关键动作.txt": "feb50717062bf5892e5d55adae3f77ec005caaad6703d65bf554e95a5ac147b1",
+    "评分表.txt": "8660eca7d44aab99fec2189d730230318c1d9d7d4e0b5891ba253c5c66c6ff84",
+    "环境依赖.txt": "0dec9a503a64f7a3bb56a98d95e85b529120ec4f47937d40ae4a51c10f20da89",
+    "相关专业软件的关键步骤.txt": "1c3eb5b0a1090c1c5eea75691686b49afa4cc9831c37e7cd9228868b571fa7a1",
+    "task_fields.json": "3190655422fecc42348d7887f12e2f55d1fcbdb006e81a14dc04723da3a99312",
+    "输入数据包.zip": "ee41125caa46f68b7a38183ff36ff2fb74054e10dbdacdae241b3e8964077a1c",
+    "reference.zip": "17afcde91e3f164201cd5edc519af77855d227c50f328828c30e35b2af8677fa",
+    "关键标准答案.xlsx": "bf789c5fa806e712043e4497df3d8d0b4911506fead17b0902ed34696438081b",
+    "任务规格转化.xlsx": "603b0924193ee67bacd9433911912b05d79fd140c62e8ea3ee132e872fed026c",
+    "ALE-专家数据作业表_q2463.csv": "12d6deafeb834651c95d0eecf4fe1456364c430e5dca6e65f1e26beeea02649b"
+  },
+  "online_ai_field_used_as_conclusion": false,
+  "reviewed_on": "2026-08-12"
+}
